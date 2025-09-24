@@ -318,7 +318,6 @@
 )
 
 ;; Admin functions
-
 ;; Add or update supported chain
 (define-public (update-supported-chain 
   (chain-identifier (string-ascii 20))
