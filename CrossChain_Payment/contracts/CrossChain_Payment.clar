@@ -284,7 +284,6 @@
     (ok true)
   )
 )
-
 ;; Refund expired payment
 (define-public (refund-payment (payment-id (buff 32)))
   (let (
