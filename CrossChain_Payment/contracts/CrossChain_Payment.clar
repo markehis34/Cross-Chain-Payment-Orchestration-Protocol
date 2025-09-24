@@ -65,7 +65,6 @@
   { user: principal }
   { nonce: uint }
 )
-
 ;; Payment escrow balances
 (define-map escrow-balances
   { user: principal, token: (optional principal) }
