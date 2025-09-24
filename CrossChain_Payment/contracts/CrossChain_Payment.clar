@@ -138,7 +138,6 @@
 )
 
 ;; Public functions
-
 ;; Initialize a cross-chain payment
 (define-public (initiate-payment 
   (recipient principal)
