@@ -240,7 +240,6 @@
     (ok true)
   )
 )
-
 ;; Validate and execute payment completion
 (define-public (complete-payment (payment-id (buff 32)))
   (let (
