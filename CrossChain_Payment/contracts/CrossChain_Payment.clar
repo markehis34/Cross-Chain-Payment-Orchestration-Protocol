@@ -376,7 +376,6 @@
 (define-read-only (get-nonce (user principal))
   (get-user-nonce user)
 )
-
 ;; Check if payment is expired
 (define-read-only (is-payment-expired (payment-id (buff 32)))
   (match (map-get? payments { payment-id: payment-id })
