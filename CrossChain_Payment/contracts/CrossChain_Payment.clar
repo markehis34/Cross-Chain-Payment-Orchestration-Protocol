@@ -201,7 +201,6 @@
     (ok payment-id)
   )
 )
-
 ;; Submit proof of payment execution on destination chain
 (define-public (submit-proof
   (payment-id (buff 32))
