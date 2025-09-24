@@ -338,7 +338,6 @@
     (ok true)
   )
 )
-
 ;; Update protocol fee rate
 (define-public (set-protocol-fee-rate (new-rate uint))
   (begin
