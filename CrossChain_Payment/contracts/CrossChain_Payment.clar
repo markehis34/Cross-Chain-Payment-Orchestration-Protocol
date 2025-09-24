@@ -74,7 +74,6 @@
 ;; Global state
 (define-data-var total-payments uint u0)
 (define-data-var protocol-fee-rate uint u250) ;; 2.5% in basis points
-
 ;; Initialize supported chains
 (map-set supported-chains 
   { chain-id: "stacks-mainnet" }
